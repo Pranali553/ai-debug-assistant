@@ -15,7 +15,7 @@ An AI-powered error debugging system using RAG + Semantic Search + LLM fallback.
 - SentenceTransformers
 - Scikit-learn
 - NLP (Embeddings)
-- FastAPI (optional frontend integration)
+- FastAPI (frontend integration)
 
 ## Architecture
 RAG → LLM → Semantic Fallback
